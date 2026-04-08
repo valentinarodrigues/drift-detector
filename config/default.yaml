@@ -1,0 +1,28 @@
+# Default configuration for DriftMonitor
+psi_bins: 10
+psi_thresholds:
+  warning: 0.10
+  critical: 0.20
+
+ks_alpha: 0.05
+chi2_alpha: 0.05
+
+wasserstein_thresholds:
+  warning: 0.1   # in units of reference std
+  critical: 0.3
+
+js_thresholds:
+  warning: 0.10
+  critical: 0.20
+
+tests_continuous:
+  - ks
+  - psi
+  - wasserstein
+  - js
+
+tests_categorical:
+  - chi2
+  - psi
+
+window_size: 1000
